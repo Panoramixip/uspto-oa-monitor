@@ -1,7 +1,7 @@
 [filter_oas] Listing product files: https://api.uspto.gov/api/v1/datasets/products/TRTDXFAP?fileDataFromDate=2026-11-30&fileDataToDate=2026-12-08&includeFiles=true&limit=100
-[filter_oas] Found 7 candidate files: ['apc261130.zip', 'apc261201.zip', 'apc261202.zip', 'apc261203.zip', 'apc261204.zip', 'apc261205.zip', 'apc261206.zip']
-[filter_oas] Downloading apc261206.zip (5629781) from https://api.uspto.gov/api/v1/datasets/products/files/TRTDXFAP/apc261206.zip
-[filter_oas] Downloaded to /tmp/tmp3voxq6up/apc261206.zip (5629781 bytes)
-[filter_oas] apc261206.zip: 1 qualifying record(s).
-[filter_oas] Wrote outputs: 1 new record(s), 220 in rolling 7-day window.
+[filter_oas] Found 8 candidate files: ['apc261130.zip', 'apc261201.zip', 'apc261202.zip', 'apc261203.zip', 'apc261204.zip', 'apc261205.zip', 'apc261206.zip', 'apc261207.zip']
+[filter_oas] Downloading apc261207.zip (52989931) from https://api.uspto.gov/api/v1/datasets/products/files/TRTDXFAP/apc261207.zip
+[filter_oas] Downloaded to /tmp/tmpby49d3ac/apc261207.zip (52989931 bytes)
+[filter_oas] apc261207.zip: 59 qualifying record(s).
+[filter_oas] Wrote outputs: 59 new record(s), 279 in rolling 7-day window.
 [filter_oas] Done.
