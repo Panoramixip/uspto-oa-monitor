@@ -2,6 +2,22 @@
  "generated": "2026-12-08",
  "records": [
   {
+   "serial": "99166072",
+   "mark": "ASKLEX.AI",
+   "applicant": "Jeremy Malcolm",
+   "applicant_country": "AU",
+   "route": "Direct US application",
+   "international_registration": "",
+   "office_action": "FINAL REFUSAL E-MAILED",
+   "office_action_code": "GNFR",
+   "office_action_date": "2026-12-06",
+   "filing_date": "2025-05-01",
+   "status_code": "645",
+   "tsdr_status": "https://tsdr.uspto.gov/#caseNumber=99166072&caseType=SERIAL_NO&searchType=statusSearch",
+   "tsdr_documents": "https://tsdr.uspto.gov/documentviewer?caseId=sn99166072",
+   "found_date": "2026-12-08"
+  },
+  {
    "serial": "79454469",
    "mark": "EPLAN PRO PANEL",
    "applicant": "EPLAN GmbH & Co. KG",
