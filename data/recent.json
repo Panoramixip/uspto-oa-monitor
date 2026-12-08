@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-08",
  "records": [
   {
    "serial": "79454469",
@@ -3504,38 +3504,6 @@
    "tsdr_status": "https://tsdr.uspto.gov/#caseNumber=99896811&caseType=SERIAL_NO&searchType=statusSearch",
    "tsdr_documents": "https://tsdr.uspto.gov/documentviewer?caseId=sn99896811",
    "found_date": "2026-12-01"
-  },
-  {
-   "serial": "50018945",
-   "mark": "ASPEN EMPIRE LIMOUSINE",
-   "applicant": "Luca Petru Constantinescu",
-   "applicant_country": "RO",
-   "route": "Direct US application",
-   "international_registration": "",
-   "office_action": "NON-FINAL ACTION E-MAILED",
-   "office_action_code": "GNRT",
-   "office_action_date": "2026-11-28",
-   "filing_date": "2026-07-28",
-   "status_code": "641",
-   "tsdr_status": "https://tsdr.uspto.gov/#caseNumber=50018945&caseType=SERIAL_NO&searchType=statusSearch",
-   "tsdr_documents": "https://tsdr.uspto.gov/documentviewer?caseId=sn50018945",
-   "found_date": "2026-11-29"
-  },
-  {
-   "serial": "98967676",
-   "mark": "BLINOR",
-   "applicant": "Wang, Yixin",
-   "applicant_country": "CN",
-   "route": "Direct US application",
-   "international_registration": "",
-   "office_action": "NON-FINAL ACTION E-MAILED",
-   "office_action_code": "GNRT",
-   "office_action_date": "2026-11-28",
-   "filing_date": "2025-01-16",
-   "status_code": "641",
-   "tsdr_status": "https://tsdr.uspto.gov/#caseNumber=98967676&caseType=SERIAL_NO&searchType=statusSearch",
-   "tsdr_documents": "https://tsdr.uspto.gov/documentviewer?caseId=sn98967676",
-   "found_date": "2026-11-29"
   }
  ]
 }
