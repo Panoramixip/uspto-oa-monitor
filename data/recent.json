@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "records": [
   {
    "serial": "50046846",
@@ -4432,38 +4432,6 @@
    "tsdr_status": "https://tsdr.uspto.gov/#caseNumber=50039487&caseType=SERIAL_NO&searchType=statusSearch",
    "tsdr_documents": "https://tsdr.uspto.gov/documentviewer?caseId=sn50039487",
    "found_date": "2026-12-02"
-  },
-  {
-   "serial": "99896812",
-   "mark": "DONADONI",
-   "applicant": "PHAM THI HIEN NGOC",
-   "applicant_country": "VN",
-   "route": "Direct US application",
-   "international_registration": "",
-   "office_action": "NON-FINAL ACTION E-MAILED",
-   "office_action_code": "GNRT",
-   "office_action_date": "2026-11-29",
-   "filing_date": "2026-06-21",
-   "status_code": "641",
-   "tsdr_status": "https://tsdr.uspto.gov/#caseNumber=99896812&caseType=SERIAL_NO&searchType=statusSearch",
-   "tsdr_documents": "https://tsdr.uspto.gov/documentviewer?caseId=sn99896812",
-   "found_date": "2026-12-01"
-  },
-  {
-   "serial": "99896811",
-   "mark": "DENEMOTA",
-   "applicant": "QUACH THI VAN ANH",
-   "applicant_country": "VN",
-   "route": "Direct US application",
-   "international_registration": "",
-   "office_action": "NON-FINAL ACTION E-MAILED",
-   "office_action_code": "GNRT",
-   "office_action_date": "2026-11-29",
-   "filing_date": "2026-06-21",
-   "status_code": "641",
-   "tsdr_status": "https://tsdr.uspto.gov/#caseNumber=99896811&caseType=SERIAL_NO&searchType=statusSearch",
-   "tsdr_documents": "https://tsdr.uspto.gov/documentviewer?caseId=sn99896811",
-   "found_date": "2026-12-01"
   }
  ]
 }
