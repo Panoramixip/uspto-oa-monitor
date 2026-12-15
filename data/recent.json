@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "records": [
+  {
+   "serial": "97882110",
+   "mark": "GUJJU NASTO REAL TASTE OF GUJARAT",
+   "applicant": "Vinayak Foods",
+   "applicant_country": "IN",
+   "route": "Direct US application",
+   "international_registration": "",
+   "office_action": "NON-FINAL ACTION E-MAILED",
+   "office_action_code": "GNRT",
+   "office_action_date": "2026-12-13",
+   "filing_date": "2023-04-11",
+   "status_code": "641",
+   "tsdr_status": "https://tsdr.uspto.gov/#caseNumber=97882110&caseType=SERIAL_NO&searchType=statusSearch",
+   "tsdr_documents": "https://tsdr.uspto.gov/documentviewer?caseId=sn97882110",
+   "found_date": "2026-12-15"
+  },
+  {
+   "serial": "50088861",
+   "mark": "IRISLARS",
+   "applicant": "Shenzhen Qingjun Technology Co., Ltd.",
+   "applicant_country": "CN",
+   "route": "Direct US application",
+   "international_registration": "",
+   "office_action": "NON-FINAL ACTION E-MAILED",
+   "office_action_code": "GNRT",
+   "office_action_date": "2026-12-13",
+   "filing_date": "2026-09-03",
+   "status_code": "641",
+   "tsdr_status": "https://tsdr.uspto.gov/#caseNumber=50088861&caseType=SERIAL_NO&searchType=statusSearch",
+   "tsdr_documents": "https://tsdr.uspto.gov/documentviewer?caseId=sn50088861",
+   "found_date": "2026-12-15"
+  },
   {
    "serial": "79455079",
    "mark": "XROCK AUTOHAMMER",
